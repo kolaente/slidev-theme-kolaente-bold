@@ -1,0 +1,42 @@
+{
+  "name": "slidev-theme-kolaente-bold",
+  "version": "1.0.0",
+  "description": "Bold, colorful theme for slidev. Based on the default slidev theme.",
+  "author": "kolaente <hello@kolaente.de>",
+  "license": "MIT",
+  "funding": "https://github.com/sponsors/kolaente",
+  "homepage": "https://sli.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kolaente/slidev-theme-kolaente-bold"
+  },
+  "bugs": "https://github.com/kolaente/slidev-theme-kolaente-bold/issues",
+  "keywords": [
+    "slidev-theme",
+    "slidev"
+  ],
+  "engines": {
+    "node": ">=14.0.0",
+    "slidev": ">=v0.47.0"
+  },
+  "slidev": {
+    "colorSchema": "light",
+    "defaults": {
+      "transition": "fade",
+      "fonts": {
+        "mono": "Fira Code",
+        "sans": "Open Sans",
+        "local": "Open Sans"
+      }
+    }
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.2.10",
+    "@fontsource-variable/dm-sans": "^5.2.8",
+    "@fontsource-variable/open-sans": "^5.2.7",
+    "@fontsource/delicious-handrawn": "^5.2.8",
+    "@slidev/types": "^0.47.0",
+    "codemirror-theme-vars": "^0.1.2",
+    "prism-theme-vars": "^0.2.4"
+  }
+}
